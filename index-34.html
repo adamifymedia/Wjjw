@@ -1,0 +1,2525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dubai Concrete Cutting — Core, slab, wall and controlled demolition across UAE. Fast response, proper equipment, clean accurate work. Call 0545477065.">
+<title>Dubai Concrete Cutting — Core, Slab, Wall & Controlled Demolition Across UAE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0e0f11;
+    --bg-2: #131518;
+    --bg-3: #1a1d21;
+    --line: #25292e;
+    --line-2: #2f343a;
+    --text: #ececec;
+    --muted: #8a8f97;
+    --white: #ffffff;
+    --red: #e2231a;
+    --red-2: #ff3a30;
+    --red-dark: #b81910;
+    --green: #25d366;
+    --green-dark: #1aa851;
+    --yellow: #f5b400;
+    --container: 1240px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Archivo', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    font-size: 16px;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+  .mono { font-family: 'JetBrains Mono', monospace; font-weight: 500; letter-spacing: 0.02em; }
+
+  /* ===== TOP STRIP ===== */
+  .top-strip {
+    background: var(--red);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .top-strip .container {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 38px; gap: 16px;
+  }
+  .top-strip .ts-left { display: flex; align-items: center; gap: 10px; }
+  .top-strip .pulse {
+    width: 8px; height: 8px; border-radius: 50%; background: #fff;
+    box-shadow: 0 0 0 0 rgba(255,255,255,0.6);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(255,255,255,0); }
+    100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
+  }
+  .top-strip .ts-right { display: flex; align-items: center; gap: 22px; }
+  .top-strip .ts-right span { display: flex; align-items: center; gap: 6px; }
+  @media (max-width: 720px) {
+    .top-strip .ts-right { display: none; }
+    .top-strip .container { justify-content: center; }
+  }
+
+  /* ===== NAV ===== */
+  header.nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(14,15,17,0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 78px;
+  }
+  .logo {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .logo-mark {
+    width: 42px; height: 42px;
+    background: var(--red);
+    display: grid; place-items: center;
+    position: relative;
+    flex-shrink: 0;
+  }
+  .logo-mark::after {
+    content: ''; position: absolute; inset: 5px;
+    border: 1.5px solid rgba(255,255,255,0.55);
+  }
+  .logo-mark svg { position: relative; z-index: 2; }
+  .logo-text {
+    line-height: 1;
+  }
+  .logo-text .ln1 {
+    font-weight: 900; font-size: 16px; letter-spacing: 0.02em; color: #fff;
+    text-transform: uppercase;
+  }
+  .logo-text .ln2 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--muted); margin-top: 4px;
+    letter-spacing: 0.18em; text-transform: uppercase;
+  }
+  nav ul {
+    display: flex; gap: 32px; list-style: none;
+  }
+  nav ul a {
+    font-size: 14px; font-weight: 500; color: var(--text);
+    letter-spacing: 0.02em; transition: color 0.2s;
+  }
+  nav ul a:hover { color: var(--red-2); }
+  .nav-cta {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .nav-call {
+    display: flex; align-items: center; gap: 10px;
+    background: var(--red);
+    color: #fff; padding: 12px 20px;
+    font-weight: 700; font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: background 0.2s;
+  }
+  .nav-call:hover { background: var(--red-dark); }
+  .nav-call svg { width: 16px; height: 16px; }
+
+  @media (max-width: 960px) {
+    nav ul { display: none; }
+  }
+  @media (max-width: 540px) {
+    .logo-text .ln2 { display: none; }
+    .nav-call span.full { display: none; }
+    .nav-inner { height: 64px; }
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    background: var(--bg);
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 80% 10%, rgba(226,35,26,0.18), transparent 50%),
+      radial-gradient(circle at 10% 90%, rgba(226,35,26,0.08), transparent 50%),
+      linear-gradient(180deg, #0e0f11 0%, #16181c 100%);
+  }
+  .hero-grid-bg {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: linear-gradient(180deg, rgba(0,0,0,1) 0%, rgba(0,0,0,0.2) 100%);
+  }
+  .hero-inner {
+    position: relative; z-index: 2;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 64px;
+    align-items: center;
+    padding: 80px 0 100px;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(226,35,26,0.1);
+    border: 1px solid rgba(226,35,26,0.3);
+    padding: 8px 14px;
+    color: var(--red-2);
+    font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .hero-tag .dot {
+    width: 6px; height: 6px; border-radius: 50%; background: var(--red-2);
+    box-shadow: 0 0 8px var(--red-2);
+  }
+  h1.hero-title {
+    font-size: clamp(38px, 5.4vw, 72px);
+    font-weight: 900;
+    line-height: 0.98;
+    letter-spacing: -0.025em;
+    color: #fff;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+  h1.hero-title .red { color: var(--red-2); }
+  h1.hero-title .outline {
+    -webkit-text-stroke: 1.5px var(--text);
+    color: transparent;
+  }
+  .hero-sub {
+    font-size: clamp(16px, 1.4vw, 19px);
+    color: var(--muted);
+    max-width: 540px;
+    margin-bottom: 36px;
+    line-height: 1.6;
+  }
+  .hero-ctas {
+    display: flex; gap: 14px; flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 18px 28px;
+    font-weight: 700; font-size: 15px;
+    letter-spacing: 0.02em;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+  }
+  .btn svg { width: 20px; height: 20px; }
+  .btn-call {
+    background: var(--red); color: #fff;
+  }
+  .btn-call:hover { background: var(--red-dark); transform: translateY(-1px); }
+  .btn-wa {
+    background: var(--green); color: #fff;
+  }
+  .btn-wa:hover { background: var(--green-dark); transform: translateY(-1px); }
+  .btn-ghost {
+    background: transparent; color: #fff; border-color: var(--line-2);
+  }
+  .btn-ghost:hover { border-color: #fff; }
+
+  .hero-trust {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 28px;
+  }
+  .trust-item {
+    display: flex; flex-direction: column;
+    padding-right: 16px;
+    border-right: 1px solid var(--line);
+  }
+  .trust-item:last-child { border-right: none; padding-right: 0; }
+  .trust-item .num {
+    font-size: clamp(22px, 2.4vw, 30px);
+    font-weight: 900; color: #fff;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .trust-item .num .red { color: var(--red-2); }
+  .trust-item .lbl {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 8px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  /* Hero right — visual block */
+  .hero-visual {
+    position: relative;
+  }
+  .visual-card {
+    background: linear-gradient(180deg, #1a1d21 0%, #131518 100%);
+    border: 1px solid var(--line-2);
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+  }
+  .visual-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 4px; background: var(--red);
+    z-index: 3;
+  }
+  .visual-status {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 22px;
+    border-bottom: 1px solid var(--line-2);
+    background: rgba(0,0,0,0.2);
+  }
+  .visual-status .left { display: flex; align-items: center; gap: 10px; }
+  .visual-status .live {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #25d366;
+    box-shadow: 0 0 10px rgba(37,211,102,0.8);
+    animation: pulse-g 2s infinite;
+  }
+  @keyframes pulse-g {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  .visual-status .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 0.14em;
+    color: var(--muted); text-transform: uppercase;
+  }
+  .visual-status .right {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+  .visual-body {
+    padding: 30px 26px;
+  }
+  .visual-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--muted);
+    letter-spacing: 0.18em; text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .visual-headline {
+    font-size: 26px; font-weight: 800; color: #fff;
+    line-height: 1.1; letter-spacing: -0.015em;
+    margin-bottom: 22px;
+  }
+  .visual-list {
+    list-style: none;
+    display: flex; flex-direction: column; gap: 0;
+    border-top: 1px solid var(--line-2);
+  }
+  .visual-list li {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line-2);
+    font-size: 14px;
+  }
+  .visual-list .name { color: var(--text); font-weight: 600; }
+  .visual-list .status {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--green);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .visual-list .status .d {
+    width: 6px; height: 6px; border-radius: 50%; background: var(--green);
+  }
+  .visual-footer {
+    margin-top: 22px; padding-top: 22px;
+    border-top: 1px solid var(--line-2);
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .visual-footer .resp {
+    font-size: 12px; color: var(--muted); text-transform: uppercase;
+    letter-spacing: 0.12em; font-weight: 600;
+  }
+  .visual-footer .time {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 18px; font-weight: 700; color: #fff;
+  }
+  .visual-footer .time .red { color: var(--red-2); }
+
+  .equipment-badge {
+    position: absolute;
+    bottom: -22px; right: -22px;
+    background: var(--red);
+    color: #fff;
+    padding: 18px 22px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: flex; align-items: center; gap: 12px;
+    box-shadow: 0 20px 50px rgba(226,35,26,0.4);
+    z-index: 2;
+  }
+  .equipment-badge svg { width: 28px; height: 28px; }
+
+  @media (max-width: 980px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 48px; padding: 50px 0 70px; }
+    .hero-trust { grid-template-columns: repeat(2, 1fr); }
+    .trust-item { padding: 16px 12px 16px 0; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .trust-item:nth-child(2) { border-right: none; }
+    .trust-item:nth-child(3), .trust-item:nth-child(4) { border-bottom: none; }
+    .equipment-badge { display: none; }
+  }
+  @media (max-width: 540px) {
+    .hero-ctas .btn { flex: 1; justify-content: center; min-width: calc(50% - 7px); padding: 16px 12px; font-size: 14px; }
+    .hero-ctas .btn-ghost { flex-basis: 100%; }
+  }
+
+  /* ===== MARQUEE STRIP ===== */
+  .strip {
+    background: #16181c;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .strip-track {
+    display: flex; gap: 60px;
+    padding: 22px 0;
+    animation: marquee 35s linear infinite;
+    white-space: nowrap;
+  }
+  .strip-track .item {
+    display: flex; align-items: center; gap: 14px;
+    color: var(--muted);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .strip-track .item svg { width: 16px; height: 16px; color: var(--red); flex-shrink: 0; }
+  .strip-track .item span.dot { width: 5px; height: 5px; border-radius: 50%; background: var(--red); }
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* ===== SECTIONS ===== */
+  section {
+    padding: 100px 0;
+    position: relative;
+  }
+  @media (max-width: 768px) { section { padding: 70px 0; } }
+
+  .sec-header {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 60px;
+    align-items: end;
+    margin-bottom: 56px;
+  }
+  .sec-header.center {
+    grid-template-columns: 1fr;
+    text-align: center;
+    max-width: 780px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .sec-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; font-weight: 600;
+    letter-spacing: 0.18em;
+    color: var(--red-2);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  .sec-eyebrow::before {
+    content: ''; width: 22px; height: 1px; background: var(--red-2);
+  }
+  .sec-header.center .sec-eyebrow {
+    display: inline-flex; margin-left: auto; margin-right: auto;
+  }
+  .sec-title {
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    color: #fff;
+    text-transform: uppercase;
+  }
+  .sec-title .red { color: var(--red-2); }
+  .sec-desc {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 540px;
+    line-height: 1.65;
+  }
+  .sec-header.center .sec-desc { margin-left: auto; margin-right: auto; }
+  @media (max-width: 880px) {
+    .sec-header { grid-template-columns: 1fr; gap: 20px; }
+  }
+
+  /* ===== SERVICES ===== */
+  .services {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .service-card {
+    background: var(--bg-2);
+    padding: 38px 32px;
+    position: relative;
+    transition: background 0.3s;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .service-card:hover { background: var(--bg-3); }
+  .service-card::before {
+    content: '';
+    position: absolute; left: 0; top: 0; bottom: 0;
+    width: 3px; background: var(--red);
+    transform: scaleY(0); transform-origin: top;
+    transition: transform 0.3s;
+  }
+  .service-card:hover::before { transform: scaleY(1); }
+  .service-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--muted);
+    letter-spacing: 0.15em;
+    margin-bottom: 22px;
+  }
+  .service-icon {
+    width: 54px; height: 54px;
+    background: var(--bg);
+    border: 1px solid var(--line-2);
+    display: grid; place-items: center;
+    margin-bottom: 24px;
+    color: var(--red-2);
+  }
+  .service-icon svg { width: 26px; height: 26px; }
+  .service-name {
+    font-size: 22px; font-weight: 800;
+    color: #fff;
+    margin-bottom: 12px;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+  }
+  .service-desc {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+    flex: 1;
+  }
+  .service-meta {
+    display: flex; align-items: center; gap: 16px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; color: var(--muted);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .service-meta .tag {
+    display: flex; align-items: center; gap: 6px;
+  }
+  .service-meta .tag .d {
+    width: 5px; height: 5px; border-radius: 50%; background: var(--red-2);
+  }
+
+  @media (max-width: 980px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== EQUIPMENT ===== */
+  .equipment {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .equip-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .equip-img {
+    position: relative;
+    aspect-ratio: 5/6;
+    background: #0a0b0d;
+    border: 1px solid var(--line-2);
+    overflow: hidden;
+  }
+  .equip-img::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 50% 35%, rgba(226,35,26,0.15), transparent 60%),
+      linear-gradient(180deg, #1a1d21 0%, #0a0b0d 100%);
+  }
+  .equip-svg-wrap {
+    position: absolute; inset: 0;
+    display: grid; place-items: center;
+  }
+  .equip-svg-wrap svg { width: 75%; height: auto; }
+  .equip-overlay-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .equip-img-label {
+    position: absolute; left: 20px; top: 20px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--red-2);
+    background: rgba(0,0,0,0.55);
+    padding: 6px 10px;
+    border: 1px solid rgba(226,35,26,0.4);
+  }
+  .equip-img-spec {
+    position: absolute; right: 20px; bottom: 20px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; letter-spacing: 0.1em;
+    color: var(--muted);
+    background: rgba(0,0,0,0.55);
+    padding: 6px 10px;
+    border: 1px solid var(--line-2);
+  }
+
+  .equip-list {
+    list-style: none;
+    margin-top: 36px;
+  }
+  .equip-list li {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 22px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+  .equip-list li:first-child { border-top: 1px solid var(--line); }
+  .equip-list .ico {
+    width: 44px; height: 44px;
+    background: var(--bg);
+    border: 1px solid var(--line-2);
+    display: grid; place-items: center;
+    color: var(--red-2);
+  }
+  .equip-list .ico svg { width: 22px; height: 22px; }
+  .equip-list h4 {
+    font-size: 17px; font-weight: 800;
+    color: #fff; margin-bottom: 6px;
+    letter-spacing: 0.01em;
+  }
+  .equip-list p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 980px) {
+    .equip-wrap { grid-template-columns: 1fr; gap: 50px; }
+    .equip-img { max-width: 460px; margin: 0 auto; }
+  }
+
+  /* ===== WHY CHOOSE ===== */
+  .why {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .why-card {
+    background: var(--bg-2);
+    padding: 36px 28px;
+    text-align: left;
+    position: relative;
+  }
+  .why-card .big-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--red-2);
+    letter-spacing: 0.15em;
+    margin-bottom: 24px;
+    font-weight: 700;
+  }
+  .why-card h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 14px;
+    line-height: 1.15;
+    letter-spacing: -0.005em;
+  }
+  .why-card p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+  @media (max-width: 980px) {
+    .why-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .why-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== PROCESS ===== */
+  .process {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+  }
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    position: relative;
+  }
+  .process-steps::before {
+    content: '';
+    position: absolute;
+    top: 38px; left: 8%; right: 8%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--line-2) 20%, var(--line-2) 80%, transparent);
+    z-index: 0;
+  }
+  .step {
+    position: relative;
+    z-index: 1;
+    background: var(--bg-2);
+    padding: 0 12px;
+    text-align: center;
+  }
+  .step-circle {
+    width: 76px; height: 76px;
+    background: var(--bg);
+    border: 1px solid var(--line-2);
+    margin: 0 auto 22px;
+    display: grid; place-items: center;
+    position: relative;
+    color: #fff;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 24px; font-weight: 700;
+  }
+  .step-circle::before {
+    content: '';
+    position: absolute; inset: -6px;
+    border: 1px solid rgba(226,35,26,0.25);
+  }
+  .step:hover .step-circle {
+    border-color: var(--red);
+    color: var(--red-2);
+  }
+  .step h4 {
+    font-size: 17px; font-weight: 800;
+    color: #fff; margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+  .step p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  @media (max-width: 880px) {
+    .process-steps { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .process-steps::before { display: none; }
+  }
+
+  /* ===== EMERGENCY ===== */
+  .emergency {
+    background:
+      linear-gradient(135deg, rgba(226,35,26,0.95) 0%, rgba(180,18,12,0.95) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><path d='M0 50L50 0L100 50L50 100Z' fill='none' stroke='white' stroke-opacity='0.06' stroke-width='1'/></svg>");
+    color: #fff;
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .emergency::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 90% 30%, rgba(255,255,255,0.08), transparent 50%);
+  }
+  .emerg-inner {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative; z-index: 1;
+  }
+  .emerg-tag {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 8px 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .emerg-tag .blink {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #fff;
+    animation: blink 1.2s infinite;
+  }
+  @keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0.2; }
+  }
+  .emerg-inner h2 {
+    font-size: clamp(32px, 4.5vw, 56px);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .emerg-inner p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.88);
+    margin-bottom: 32px;
+    max-width: 540px;
+  }
+  .emerg-ctas {
+    display: flex; gap: 14px; flex-wrap: wrap;
+  }
+  .btn-black {
+    background: #0e0f11;
+    color: #fff;
+  }
+  .btn-black:hover { background: #000; }
+  .btn-white {
+    background: #fff;
+    color: var(--red);
+  }
+  .btn-white:hover { background: #f1f1f1; }
+
+  .emerg-card {
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 32px;
+    backdrop-filter: blur(6px);
+  }
+  .emerg-card .lbl {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 14px;
+  }
+  .emerg-card .big {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+  }
+  .emerg-card .sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 24px;
+  }
+  .emerg-card .row {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 0;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    font-size: 14px;
+  }
+  .emerg-card .row span:last-child { font-weight: 700; }
+
+  @media (max-width: 880px) {
+    .emerg-inner { grid-template-columns: 1fr; gap: 40px; }
+  }
+
+  /* ===== PROJECTS / BEFORE-AFTER ===== */
+  .projects {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    grid-template-rows: repeat(2, 280px);
+    gap: 16px;
+  }
+  .project {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    cursor: pointer;
+    transition: transform 0.4s, border-color 0.3s;
+  }
+  .project:hover { border-color: var(--red); transform: translateY(-3px); }
+  .project:nth-child(1) {
+    grid-row: span 2;
+  }
+  .project-visual {
+    position: absolute; inset: 0;
+    display: flex;
+  }
+  .ba-half {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+  }
+  .ba-half.before {
+    background:
+      linear-gradient(180deg, #1a1d21 0%, #0a0b0d 100%);
+  }
+  .ba-half.before::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      repeating-linear-gradient(45deg, transparent 0, transparent 4px, rgba(255,255,255,0.04) 4px, rgba(255,255,255,0.04) 5px),
+      radial-gradient(circle at 50% 50%, rgba(255,255,255,0.06), transparent 70%);
+  }
+  .ba-half.after {
+    background:
+      linear-gradient(180deg, #2a2d31 0%, #1a1d21 100%);
+  }
+  .ba-half.after::before {
+    content: '';
+    position: absolute;
+    left: 35%; top: 25%;
+    width: 30%; height: 50%;
+    background: #0a0b0d;
+    box-shadow: 0 0 0 2px rgba(226,35,26,0.4), inset 0 0 40px rgba(0,0,0,0.8);
+  }
+  .ba-label {
+    position: absolute;
+    bottom: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 5px 9px;
+    background: rgba(0,0,0,0.75);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: #fff;
+  }
+  .ba-half.before .ba-label { left: 12px; }
+  .ba-half.after .ba-label {
+    right: 12px;
+    background: var(--red);
+    border-color: transparent;
+  }
+  .ba-divider {
+    position: absolute;
+    top: 0; bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: var(--red);
+    z-index: 2;
+  }
+  .ba-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30px; height: 30px;
+    background: var(--red);
+    border-radius: 50%;
+    display: grid; place-items: center;
+  }
+  .ba-divider::after {
+    content: '⇄';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    z-index: 3;
+  }
+  .project-info {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 20px;
+    background: linear-gradient(180deg, transparent, rgba(0,0,0,0.92) 60%);
+    z-index: 3;
+    color: #fff;
+  }
+  .project-info .typ {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--red-2);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .project-info h4 {
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+  }
+  .project-info .loc {
+    margin-top: 4px;
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.65);
+  }
+
+  @media (max-width: 880px) {
+    .projects-grid { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 240px); }
+    .project:nth-child(1) { grid-row: span 1; grid-column: span 2; }
+  }
+  @media (max-width: 540px) {
+    .projects-grid { grid-template-columns: 1fr; grid-template-rows: repeat(5, 220px); }
+    .project:nth-child(1) { grid-column: span 1; }
+  }
+
+  /* ===== COVERAGE ===== */
+  .coverage {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+  }
+  .coverage-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 70px;
+    align-items: center;
+  }
+  .coverage-map {
+    position: relative;
+    aspect-ratio: 1/1;
+    max-width: 480px;
+    background: var(--bg);
+    border: 1px solid var(--line-2);
+    overflow: hidden;
+  }
+  .coverage-map::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 60% 40%, rgba(226,35,26,0.1), transparent 60%);
+  }
+  .coverage-map svg {
+    width: 100%; height: 100%;
+    position: relative; z-index: 1;
+  }
+  .map-pin {
+    position: absolute;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--red);
+    z-index: 2;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 0 0 rgba(226,35,26,0.6);
+    animation: pin-pulse 2.4s infinite;
+  }
+  @keyframes pin-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(226,35,26,0.7); }
+    100% { box-shadow: 0 0 0 22px rgba(226,35,26,0); }
+  }
+  .map-pin-label {
+    position: absolute;
+    transform: translate(-50%, calc(-100% - 18px));
+    background: #fff;
+    color: #0e0f11;
+    padding: 5px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    z-index: 3;
+  }
+
+  .coverage-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--line);
+    margin-top: 32px;
+  }
+  .coverage-list li {
+    display: flex; align-items: center; gap: 14px;
+    padding: 16px 8px;
+    border-bottom: 1px solid var(--line);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .coverage-list li .check {
+    width: 20px; height: 20px;
+    background: var(--red);
+    display: grid; place-items: center;
+    color: #fff;
+    flex-shrink: 0;
+  }
+  .coverage-list li .check svg { width: 11px; height: 11px; }
+  .coverage-list li:nth-child(odd) { border-right: 1px solid var(--line); padding-right: 18px; }
+  .coverage-list li:nth-child(even) { padding-left: 18px; }
+
+  @media (max-width: 880px) {
+    .coverage-wrap { grid-template-columns: 1fr; gap: 50px; }
+    .coverage-map { margin: 0 auto; }
+  }
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonials {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+  .test-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .test-card {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    padding: 32px 28px;
+    display: flex; flex-direction: column;
+    position: relative;
+  }
+  .test-quote {
+    color: var(--red-2);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 14px;
+  }
+  .test-stars {
+    display: flex; gap: 3px; margin-bottom: 16px;
+  }
+  .test-stars svg { width: 16px; height: 16px; color: var(--yellow); fill: currentColor; }
+  .test-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text);
+    margin-bottom: 28px;
+    flex: 1;
+  }
+  .test-author {
+    display: flex; align-items: center; gap: 14px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+  }
+  .test-author .av {
+    width: 44px; height: 44px;
+    background: var(--red);
+    color: #fff;
+    display: grid; place-items: center;
+    font-weight: 800;
+    font-size: 16px;
+    border-radius: 50%;
+  }
+  .test-author .info .name {
+    font-weight: 800;
+    color: #fff;
+    font-size: 15px;
+    margin-bottom: 2px;
+  }
+  .test-author .info .role {
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+  @media (max-width: 880px) {
+    .test-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== FAQ ===== */
+  .faq {
+    background: var(--bg-2);
+    border-top: 1px solid var(--line);
+  }
+  .faq-wrap {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+  }
+  .faq-item:first-child { border-top: 1px solid var(--line); }
+  .faq-q {
+    display: flex; align-items: center; justify-content: space-between;
+    width: 100%;
+    padding: 26px 0;
+    text-align: left;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.005em;
+    transition: color 0.2s;
+  }
+  .faq-q:hover { color: var(--red-2); }
+  .faq-q .icon {
+    width: 36px; height: 36px;
+    flex-shrink: 0;
+    border: 1px solid var(--line-2);
+    display: grid; place-items: center;
+    transition: all 0.3s;
+    position: relative;
+  }
+  .faq-q .icon::before, .faq-q .icon::after {
+    content: '';
+    position: absolute;
+    background: var(--text);
+    transition: all 0.3s;
+  }
+  .faq-q .icon::before { width: 14px; height: 1.5px; }
+  .faq-q .icon::after { width: 1.5px; height: 14px; }
+  .faq-item.open .faq-q .icon { background: var(--red); border-color: var(--red); }
+  .faq-item.open .faq-q .icon::before,
+  .faq-item.open .faq-q .icon::after { background: #fff; }
+  .faq-item.open .faq-q .icon::after { height: 0; }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+  .faq-a-inner {
+    padding: 0 0 26px 0;
+    color: var(--muted);
+    font-size: 15.5px;
+    line-height: 1.7;
+    max-width: 720px;
+  }
+  .faq-item.open .faq-a { max-height: 320px; }
+
+  /* ===== FINAL CTA ===== */
+  .final-cta {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+    padding: 110px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .final-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 50%, rgba(226,35,26,0.18), transparent 50%),
+      radial-gradient(circle at 80% 50%, rgba(226,35,26,0.08), transparent 50%);
+  }
+  .final-inner {
+    position: relative; z-index: 1;
+    text-align: center;
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .final-inner h2 {
+    font-size: clamp(40px, 6vw, 84px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 28px;
+  }
+  .final-inner h2 .red { color: var(--red-2); }
+  .final-inner p {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto 40px;
+  }
+  .final-ctas {
+    display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;
+    margin-bottom: 36px;
+  }
+  .final-info {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 28px;
+    padding-top: 36px;
+    border-top: 1px solid var(--line);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .final-info span { display: flex; align-items: center; gap: 8px; }
+  .final-info span::before {
+    content: ''; width: 5px; height: 5px; background: var(--red-2); border-radius: 50%;
+  }
+
+  /* ===== FOOTER ===== */
+  footer.foot {
+    background: #0a0b0d;
+    border-top: 1px solid var(--line);
+    padding: 60px 0 30px;
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 50px;
+    margin-bottom: 50px;
+  }
+  .foot-about p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 22px;
+    max-width: 320px;
+  }
+  .foot-col h5 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .foot-col ul { list-style: none; }
+  .foot-col ul li { margin-bottom: 12px; }
+  .foot-col ul a {
+    color: var(--muted);
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+  .foot-col ul a:hover { color: #fff; }
+  .foot-contact .item {
+    display: flex; align-items: flex-start; gap: 12px;
+    margin-bottom: 18px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .foot-contact .item svg {
+    width: 16px; height: 16px;
+    color: var(--red-2);
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+  .foot-contact .item strong { color: #fff; font-weight: 700; }
+  .foot-bottom {
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 16px;
+    font-size: 12.5px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  @media (max-width: 880px) {
+    .foot-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+    .foot-about { grid-column: span 2; }
+  }
+  @media (max-width: 540px) {
+    .foot-grid { grid-template-columns: 1fr; }
+    .foot-about { grid-column: span 1; }
+  }
+
+  /* ===== FLOATING BUTTONS ===== */
+  .float-wa {
+    position: fixed;
+    bottom: 24px; right: 24px;
+    width: 60px; height: 60px;
+    background: var(--green);
+    color: #fff;
+    border-radius: 50%;
+    display: grid; place-items: center;
+    box-shadow: 0 12px 30px rgba(37,211,102,0.45);
+    z-index: 90;
+    transition: transform 0.2s;
+  }
+  .float-wa:hover { transform: scale(1.08); }
+  .float-wa svg { width: 30px; height: 30px; }
+  .float-wa::after {
+    content: '';
+    position: absolute; inset: -6px;
+    border-radius: 50%;
+    border: 2px solid rgba(37,211,102,0.4);
+    animation: ring 2s infinite;
+  }
+  @keyframes ring {
+    0% { transform: scale(0.85); opacity: 1; }
+    100% { transform: scale(1.4); opacity: 0; }
+  }
+
+  .mobile-call-bar {
+    display: none;
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #0a0b0d;
+    border-top: 1px solid var(--line);
+    z-index: 95;
+    padding: 10px 14px;
+  }
+  .mobile-call-bar-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .mobile-call-bar .btn {
+    padding: 14px 12px;
+    font-size: 14px;
+    justify-content: center;
+    width: 100%;
+  }
+  @media (max-width: 720px) {
+    .mobile-call-bar { display: block; }
+    .float-wa { bottom: 92px; }
+    footer.foot { padding-bottom: 100px; }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="top-strip">
+  <div class="container">
+    <div class="ts-left">
+      <span class="pulse"></span>
+      <span>Available now — 24/7 across UAE</span>
+    </div>
+    <div class="ts-right">
+      <span>Licensed Operators</span>
+      <span>Dust-Controlled Cutting</span>
+      <span>Same-Day Response</span>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="square">
+          <circle cx="12" cy="12" r="5"/>
+          <circle cx="12" cy="12" r="9"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <div class="ln1">Dubai Concrete<br>Cutting</div>
+        <div class="ln2">UAE · Est. Operations</div>
+      </div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#equipment">Equipment</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+971545477065" class="nav-call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span class="full">054 547 7065</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-bg"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          Concrete Cutting · Demolition · UAE
+        </div>
+        <h1 class="hero-title">
+          Cut Properly.<br>
+          Cut <span class="red">On Time.</span><br>
+          <span class="outline">Leave Clean.</span>
+        </h1>
+        <p class="hero-sub">
+          Core, slab, wall, beam and controlled demolition work for contractors, builders and property owners across Dubai, Sharjah and the wider UAE. Proper diamond equipment. Trained operators. Sites left clean.
+        </p>
+        <div class="hero-ctas">
+          <a href="tel:+971545477065" class="btn btn-call">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call 054 547 7065
+          </a>
+          <a href="https://wa.me/971545477065" class="btn btn-wa">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.5 14.4l-2.6-1.2c-.3-.1-.7 0-.9.3l-.9 1.1c-1.5-.7-2.7-1.9-3.4-3.4l1.1-.9c.3-.2.4-.6.3-.9L9.9 6.8c-.2-.4-.6-.6-1-.5l-2.3.6c-.4.1-.7.5-.7.9 0 5.4 4.4 9.8 9.8 9.8.4 0 .8-.3.9-.7l.6-2.3c.1-.4-.1-.8-.5-1zm.6-12.4H6c-2.2 0-4 1.8-4 4v16l4-4h12c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4z"/>
+            </svg>
+            WhatsApp Now
+          </a>
+          <a href="#services" class="btn btn-ghost">
+            View Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <div class="num">12<span class="red">+</span></div>
+            <div class="lbl">Years On Site</div>
+          </div>
+          <div class="trust-item">
+            <div class="num">2,400<span class="red">+</span></div>
+            <div class="lbl">Cuts Completed</div>
+          </div>
+          <div class="trust-item">
+            <div class="num">24<span class="red">/</span>7</div>
+            <div class="lbl">UAE Availability</div>
+          </div>
+          <div class="trust-item">
+            <div class="num">&lt;60<span class="red">m</span></div>
+            <div class="lbl">Response Window</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-status">
+            <div class="left">
+              <span class="live"></span>
+              <span class="label">Live Status</span>
+            </div>
+            <div class="right">Mon — Today</div>
+          </div>
+          <div class="visual-body">
+            <div class="visual-title">Today's Operations · UAE</div>
+            <div class="visual-headline">Teams active across the country right now.</div>
+            <ul class="visual-list">
+              <li>
+                <span class="name">Dubai · Business Bay</span>
+                <span class="status"><span class="d"></span>Cutting</span>
+              </li>
+              <li>
+                <span class="name">Sharjah · Al Nahda</span>
+                <span class="status"><span class="d"></span>On Route</span>
+              </li>
+              <li>
+                <span class="name">Abu Dhabi · Mussafah</span>
+                <span class="status"><span class="d"></span>Mobilising</span>
+              </li>
+              <li>
+                <span class="name">Ajman · Industrial</span>
+                <span class="status"><span class="d"></span>Cutting</span>
+              </li>
+            </ul>
+            <div class="visual-footer">
+              <div class="resp">Average Response</div>
+              <div class="time"><span class="red">42</span> min</div>
+            </div>
+          </div>
+        </div>
+        <div class="equipment-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+            <line x1="12" y1="3" x2="12" y2="6"/>
+            <line x1="12" y1="18" x2="12" y2="21"/>
+            <line x1="3" y1="12" x2="6" y2="12"/>
+            <line x1="18" y1="12" x2="21" y2="12"/>
+          </svg>
+          Diamond<br>Blade Cutting
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-track">
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>Core Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="6" width="18" height="12"/><line x1="3" y1="12" x2="21" y2="12"/></svg>Slab Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="3" width="16" height="18"/><line x1="4" y1="9" x2="20" y2="9"/></svg>Wall Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 21V8l8-5 8 5v13"/><rect x="9" y="13" width="6" height="8"/></svg>Door Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="8" width="18" height="8"/><line x1="6" y1="8" x2="6" y2="16"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="18" y1="8" x2="18" y2="16"/></svg>AC Duct Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/><line x1="6" y1="6" x2="6" y2="18"/><line x1="18" y1="6" x2="18" y2="18"/></svg>Beam Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>Controlled Demolition<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>Core Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="6" width="18" height="12"/><line x1="3" y1="12" x2="21" y2="12"/></svg>Slab Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="3" width="16" height="18"/><line x1="4" y1="9" x2="20" y2="9"/></svg>Wall Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 21V8l8-5 8 5v13"/><rect x="9" y="13" width="6" height="8"/></svg>Door Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="8" width="18" height="8"/></svg>AC Duct Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>Beam Cutting<span class="dot"></span></div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 21h18M5 21V10l7-5 7 5v11"/></svg>Controlled Demolition<span class="dot"></span></div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <div>
+        <div class="sec-eyebrow">01 / Services</div>
+        <h2 class="sec-title">What We Cut.<br><span class="red">No Job Too Heavy.</span></h2>
+      </div>
+      <p class="sec-desc">From a single 100mm core through to full slab removal and controlled demolition — the same crew, the same equipment, the same standard of work. Quoted properly. Done properly.</p>
+    </div>
+
+    <div class="services-grid fade-in">
+      <div class="service-card">
+        <div class="service-num">/01</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <circle cx="12" cy="12" r="9"/>
+            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Core Cutting</h3>
+        <p class="service-desc">Clean circular openings from 25mm to 600mm for plumbing, electrical, HVAC and structural penetrations. Wet drilled, no chipping, no over-break.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>Ø 25–600mm</span>
+          <span class="tag"><span class="d"></span>Wet Cut</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/02</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <rect x="3" y="6" width="18" height="12"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="9" y1="6" x2="9" y2="18"/>
+            <line x1="15" y1="6" x2="15" y2="18"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Slab Cutting</h3>
+        <p class="service-desc">Floor slab openings, staircase voids, lift shafts and trench cuts. Diesel and electric saws sized correctly to the depth — no cracked corners.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>Up to 400mm</span>
+          <span class="tag"><span class="d"></span>Reinforced</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/03</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <rect x="4" y="3" width="16" height="18"/>
+            <line x1="4" y1="9" x2="20" y2="9"/>
+            <line x1="12" y1="9" x2="12" y2="21"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Wall Cutting</h3>
+        <p class="service-desc">Track-mounted wall sawing for doors, windows, HVAC openings and structural modifications. Straight cuts in concrete and block walls up to 700mm.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>Track Saw</span>
+          <span class="tag"><span class="d"></span>Up to 700mm</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/04</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <path d="M4 21V8l8-5 8 5v13"/>
+            <rect x="9" y="13" width="6" height="8"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Door Cutting</h3>
+        <p class="service-desc">New door openings cut into existing walls. Marked, scored, drilled at the corners and cut clean — ready for framing without a single hammer.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>Same Day</span>
+          <span class="tag"><span class="d"></span>Frame Ready</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/05</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <rect x="3" y="8" width="18" height="8"/>
+            <line x1="7" y1="8" x2="7" y2="16"/>
+            <line x1="11" y1="8" x2="11" y2="16"/>
+            <line x1="15" y1="8" x2="15" y2="16"/>
+            <line x1="19" y1="8" x2="19" y2="16"/>
+          </svg>
+        </div>
+        <h3 class="service-name">AC Duct Cutting</h3>
+        <p class="service-desc">Precise rectangular and circular cuts for AC ductwork through slabs and walls. MEP contractors get the openings on the layout — no chasing.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>MEP Spec</span>
+          <span class="tag"><span class="d"></span>Dust Controlled</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/06</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+            <line x1="6" y1="6" x2="6" y2="18"/>
+            <line x1="12" y1="6" x2="12" y2="18"/>
+            <line x1="18" y1="6" x2="18" y2="18"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Beam Cutting</h3>
+        <p class="service-desc">Structural beam cutting and modifications with proper temporary support planning. Engineered approach, not a guess with a grinder.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>Structural</span>
+          <span class="tag"><span class="d"></span>Supported</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/07</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <path d="M3 21h18M5 21V10l7-5 7 5v11"/>
+            <path d="M9 21v-6h6v6"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Controlled Demolition</h3>
+        <p class="service-desc">Selective and full demolition for villa renovations, retail fitouts and tenant works. Saw-cut breakdown — no sledgehammer surprises.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>Saw-Cut</span>
+          <span class="tag"><span class="d"></span>Debris Removed</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">/08</div>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+            <circle cx="12" cy="12" r="9"/>
+            <polyline points="12 7 12 12 15 14"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Emergency Cutting</h3>
+        <p class="service-desc">Night work, weekend work, shutdown windows. When the programme can't slip, we mobilise within the hour across UAE.</p>
+        <div class="service-meta">
+          <span class="tag"><span class="d"></span>24/7</span>
+          <span class="tag"><span class="d"></span>UAE-Wide</span>
+        </div>
+      </div>
+
+      <div class="service-card" style="background: #1c1010; border: 1px solid rgba(226,35,26,0.3);">
+        <div class="service-num" style="color: var(--red-2);">/CALL</div>
+        <div class="service-icon" style="background: var(--red); border-color: var(--red); color: #fff;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+        <h3 class="service-name">Need A Quote Now?</h3>
+        <p class="service-desc">Send a photo or location on WhatsApp. We respond fast with a clear price and a realistic time — no inflated figures and no chasing.</p>
+        <div style="margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="tel:+971545477065" class="btn btn-call" style="padding: 12px 16px; font-size: 13px;">Call</a>
+          <a href="https://wa.me/971545477065" class="btn btn-wa" style="padding: 12px 16px; font-size: 13px;">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="equipment" id="equipment">
+  <div class="container">
+    <div class="equip-wrap">
+      <div class="equip-img fade-in">
+        <div class="equip-overlay-grid"></div>
+        <div class="equip-svg-wrap">
+          <svg viewBox="0 0 300 360" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bladeGrad" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#e8e8e8"/>
+                <stop offset="0.5" stop-color="#aaa"/>
+                <stop offset="1" stop-color="#666"/>
+              </linearGradient>
+              <linearGradient id="bodyGrad" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#e2231a"/>
+                <stop offset="1" stop-color="#8a1009"/>
+              </linearGradient>
+            </defs>
+
+            <line x1="20" y1="290" x2="280" y2="290" stroke="#444" stroke-width="1.5"/>
+            <line x1="20" y1="295" x2="280" y2="295" stroke="#333" stroke-width="0.8" stroke-dasharray="4 4"/>
+            <line x1="135" y1="290" x2="165" y2="290" stroke="#e2231a" stroke-width="3"/>
+
+            <circle cx="90" cy="280" r="22" fill="#1a1a1a" stroke="#444" stroke-width="2"/>
+            <circle cx="90" cy="280" r="8" fill="#666"/>
+            <circle cx="210" cy="280" r="22" fill="#1a1a1a" stroke="#444" stroke-width="2"/>
+            <circle cx="210" cy="280" r="8" fill="#666"/>
+
+            <rect x="70" y="180" width="160" height="90" rx="6" fill="url(#bodyGrad)" stroke="#5a0a05" stroke-width="1.5"/>
+            <rect x="80" y="195" width="50" height="35" rx="2" fill="#1a1a1a" stroke="#3a3a3a"/>
+            <rect x="85" y="200" width="40" height="6" fill="#25d366" opacity="0.5"/>
+            <rect x="85" y="210" width="40" height="3" fill="#f5b400" opacity="0.7"/>
+            <rect x="85" y="218" width="25" height="3" fill="#666"/>
+
+            <line x1="145" y1="200" x2="220" y2="200" stroke="#5a0a05" stroke-width="1"/>
+            <line x1="145" y1="208" x2="220" y2="208" stroke="#5a0a05" stroke-width="1"/>
+            <line x1="145" y1="216" x2="220" y2="216" stroke="#5a0a05" stroke-width="1"/>
+            <line x1="145" y1="224" x2="220" y2="224" stroke="#5a0a05" stroke-width="1"/>
+
+            <text x="150" y="248" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="2">DCC-700</text>
+            <text x="150" y="260" font-family="JetBrains Mono, monospace" font-size="6" fill="#fff" text-anchor="middle" letter-spacing="3" opacity="0.7">DIAMOND SAW</text>
+
+            <path d="M70 180 L40 100 L50 95 L80 175" fill="#2a2a2a" stroke="#444" stroke-width="1"/>
+            <rect x="32" y="92" width="22" height="14" rx="3" fill="#1a1a1a" stroke="#555"/>
+
+            <rect x="220" y="170" width="14" height="80" fill="#2a2a2a" stroke="#444"/>
+            <rect x="218" y="165" width="18" height="10" fill="#444"/>
+
+            <path d="M180 100 A60 60 0 0 1 270 160 L255 160 A45 45 0 0 0 195 115 Z" fill="#e2231a" stroke="#5a0a05" stroke-width="1.5"/>
+
+            <circle cx="225" cy="170" r="55" fill="url(#bladeGrad)" stroke="#444" stroke-width="1.5"/>
+            <circle cx="225" cy="170" r="45" fill="none" stroke="#333" stroke-width="1"/>
+            <circle cx="225" cy="170" r="10" fill="#1a1a1a"/>
+            <circle cx="225" cy="170" r="4" fill="#666"/>
+
+            <g stroke="#222" stroke-width="1.2" fill="none">
+              <line x1="225" y1="115" x2="225" y2="125"/>
+              <line x1="262" y1="132" x2="254" y2="139"/>
+              <line x1="280" y1="170" x2="270" y2="170"/>
+              <line x1="262" y1="208" x2="254" y2="201"/>
+              <line x1="225" y1="225" x2="225" y2="215"/>
+              <line x1="188" y1="208" x2="196" y2="201"/>
+              <line x1="170" y1="170" x2="180" y2="170"/>
+              <line x1="188" y1="132" x2="196" y2="139"/>
+            </g>
+
+            <g fill="#e2231a" opacity="0.8">
+              <circle cx="225" cy="225" r="1.5"/>
+              <circle cx="232" cy="230" r="1"/>
+              <circle cx="218" cy="232" r="1.2"/>
+              <circle cx="225" cy="240" r="0.8"/>
+            </g>
+            <g fill="#f5b400" opacity="0.6">
+              <circle cx="228" cy="228" r="1"/>
+              <circle cx="220" cy="236" r="0.7"/>
+            </g>
+
+            <g font-family="JetBrains Mono, monospace" font-size="7" fill="#888" letter-spacing="1">
+              <line x1="225" y1="115" x2="225" y2="60" stroke="#444" stroke-width="0.5"/>
+              <line x1="225" y1="60" x2="280" y2="60" stroke="#444" stroke-width="0.5"/>
+              <text x="285" y="63">Ø 600MM</text>
+              <line x1="270" y1="225" x2="290" y2="225" stroke="#444" stroke-width="0.5"/>
+              <text x="293" y="228" fill="#e2231a">DEPTH 240</text>
+            </g>
+          </svg>
+        </div>
+        <div class="equip-img-label">⏵ DCC-700 / Diamond Saw</div>
+        <div class="equip-img-spec">Ø 600 / 240mm Cut Depth</div>
+      </div>
+
+      <div class="equip-right fade-in">
+        <div class="sec-eyebrow">02 / Equipment</div>
+        <h2 class="sec-title">Proper Tools.<br><span class="red">Not Compromises.</span></h2>
+        <p class="sec-desc" style="margin-top: 22px;">A grinder doesn't cut a 400mm slab. Old blades chip openings and cost contractors their finish. We run the right machine for the job, maintained on a schedule.</p>
+
+        <ul class="equip-list">
+          <li>
+            <div class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Diamond-Tipped Blades</h4>
+              <p>Industrial-grade blades for reinforced concrete, masonry, asphalt and stone. Replaced before they wear — cleaner cuts, faster work.</p>
+            </div>
+          </li>
+          <li>
+            <div class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Wall, Slab & Wire Saws</h4>
+              <p>Track-mounted wall saws, floor saws up to 30HP, and wire sawing for deep structural cuts where standard blades won't reach.</p>
+            </div>
+          </li>
+          <li>
+            <div class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+                <path d="M3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9-9-4-9-9z"/>
+                <path d="M8 12h8M12 8v8"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Water-Cooled Dust Control</h4>
+              <p>Wet cutting on every job that allows it. No clouds of silica through occupied floors — site stays workable while we cut.</p>
+            </div>
+          </li>
+          <li>
+            <div class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+                <rect x="3" y="6" width="18" height="12" rx="1"/>
+                <line x1="7" y1="10" x2="7" y2="14"/>
+                <line x1="11" y1="10" x2="11" y2="14"/>
+                <line x1="15" y1="10" x2="15" y2="14"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Electric & Diesel Power</h4>
+              <p>Electric machines for indoor and occupied buildings. Diesel rigs for site work and remote locations. Whatever the site allows.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <div>
+        <div class="sec-eyebrow">03 / Why Contractors Call Us</div>
+        <h2 class="sec-title">Built For<br><span class="red">Working Sites.</span></h2>
+      </div>
+      <p class="sec-desc">Most cutting calls we get are from contractors who've been let down by someone else. Here's what changes when you call us instead.</p>
+    </div>
+
+    <div class="why-grid fade-in">
+      <div class="why-card">
+        <div class="big-num">/01</div>
+        <h3>We Turn Up</h3>
+        <p>If we say 7am, we're on site at 7am. If we say tonight, we're cutting tonight. The programme doesn't move because of us.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/02</div>
+        <h3>Accurate Cuts</h3>
+        <p>Openings cut to the dimension on your drawing. No "near enough." No oversized holes you have to patch later.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/03</div>
+        <h3>Clean Site</h3>
+        <p>Slurry contained, debris removed, surfaces wiped. The next trade walks straight in — not into a mess we left behind.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/04</div>
+        <h3>Honest Quoting</h3>
+        <p>One price for the work agreed. No extras invented halfway through. If conditions change on site we tell you before we cut.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/05</div>
+        <h3>Trained Operators</h3>
+        <p>Our crew run cutting machines every day — not occasionally. The job gets done by someone who's done it a thousand times.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/06</div>
+        <h3>Anywhere In UAE</h3>
+        <p>Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Fujairah, Umm Al Quwain. Same equipment. Same team. Same standard.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/07</div>
+        <h3>Insured Work</h3>
+        <p>Public liability and operator insurance in place. Documentation on request for your project file before we mobilise.</p>
+      </div>
+      <div class="why-card">
+        <div class="big-num">/08</div>
+        <h3>Direct Communication</h3>
+        <p>You talk to the operator running the job. Not a call centre. Not a relay. Direct line, faster decisions on site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="container">
+    <div class="sec-header center fade-in">
+      <div class="sec-eyebrow">04 / How We Work</div>
+      <h2 class="sec-title">From Call To <span class="red">Clean Cut.</span></h2>
+      <p class="sec-desc">No back and forth. No site visits that go nowhere. The process is simple because the work needs to start, not stall.</p>
+    </div>
+
+    <div class="process-steps fade-in">
+      <div class="step">
+        <div class="step-circle">01</div>
+        <h4>You Call</h4>
+        <p>Send a WhatsApp with a photo, drawing or location pin. We respond with what we'll cut and the price.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">02</div>
+        <h4>We Mobilise</h4>
+        <p>Crew, machine and water supply confirmed. We arrive with the right blade for your concrete — not a guess.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">03</div>
+        <h4>We Cut</h4>
+        <p>Marked out, scored, cut to the line. Reinforcement handled. Cores extracted clean. No collateral damage.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">04</div>
+        <h4>We Leave Clean</h4>
+        <p>Slurry vacuumed, debris removed, area handed over ready for the next trade. Sign off and we're gone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="emergency">
+  <div class="container">
+    <div class="emerg-inner">
+      <div>
+        <div class="emerg-tag">
+          <span class="blink"></span>
+          24/7 Urgent Cutting
+        </div>
+        <h2>Programme<br>Falling Apart?<br>Call Us.</h2>
+        <p>Shutdown windows, night work, weekend jobs, last-minute MEP openings — we mobilise within the hour across UAE. Most urgent calls are on site the same day.</p>
+        <div class="emerg-ctas">
+          <a href="tel:+971545477065" class="btn btn-black">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Call 054 547 7065
+          </a>
+          <a href="https://wa.me/971545477065" class="btn btn-white">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.5 14.4l-2.6-1.2c-.3-.1-.7 0-.9.3l-.9 1.1c-1.5-.7-2.7-1.9-3.4-3.4l1.1-.9c.3-.2.4-.6.3-.9L9.9 6.8c-.2-.4-.6-.6-1-.5l-2.3.6c-.4.1-.7.5-.7.9 0 5.4 4.4 9.8 9.8 9.8.4 0 .8-.3.9-.7l.6-2.3c.1-.4-.1-.8-.5-1zm.6-12.4H6c-2.2 0-4 1.8-4 4v16l4-4h12c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4z"/>
+            </svg>
+            Send WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="emerg-card">
+        <div class="lbl">Operations Line</div>
+        <div class="big">054 547 7065</div>
+        <div class="sub">Direct to dispatch — answered 24 hours.</div>
+        <div class="row"><span>Average Response</span><span>Under 60 min</span></div>
+        <div class="row"><span>Night Cutting</span><span>Available</span></div>
+        <div class="row"><span>Weekend Work</span><span>Available</span></div>
+        <div class="row"><span>Coverage</span><span>All Emirates</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="sec-header fade-in">
+      <div>
+        <div class="sec-eyebrow">05 / Recent Work</div>
+        <h2 class="sec-title">Cuts In <span class="red">Real Sites.</span></h2>
+      </div>
+      <p class="sec-desc">A selection of recent jobs across the UAE — from villa renovations to commercial fitouts and MEP penetrations on active construction sites.</p>
+    </div>
+
+    <div class="projects-grid fade-in">
+      <article class="project">
+        <div class="project-visual">
+          <div class="ba-half before">
+            <div class="ba-label">Before</div>
+          </div>
+          <div class="ba-half after">
+            <div class="ba-label">After</div>
+          </div>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="project-info">
+          <div class="typ">Wall Cutting · Villa</div>
+          <h4>New Doorway Opening — 2200×900mm</h4>
+          <div class="loc">Al Barsha, Dubai</div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual">
+          <div class="ba-half before">
+            <div class="ba-label">Before</div>
+          </div>
+          <div class="ba-half after">
+            <div class="ba-label">After</div>
+          </div>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="project-info">
+          <div class="typ">Slab Cutting</div>
+          <h4>Lift Shaft Opening</h4>
+          <div class="loc">Sharjah Industrial</div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual">
+          <div class="ba-half before">
+            <div class="ba-label">Before</div>
+          </div>
+          <div class="ba-half after">
+            <div class="ba-label">After</div>
+          </div>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="project-info">
+          <div class="typ">Core Cutting · MEP</div>
+          <h4>42 × Ø150mm Cores</h4>
+          <div class="loc">Business Bay Tower</div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual">
+          <div class="ba-half before">
+            <div class="ba-label">Before</div>
+          </div>
+          <div class="ba-half after">
+            <div class="ba-label">After</div>
+          </div>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="project-info">
+          <div class="typ">Controlled Demolition</div>
+          <h4>Retail Fitout Stripout</h4>
+          <div class="loc">Deira City Centre</div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual">
+          <div class="ba-half before">
+            <div class="ba-label">Before</div>
+          </div>
+          <div class="ba-half after">
+            <div class="ba-label">After</div>
+          </div>
+          <div class="ba-divider"></div>
+        </div>
+        <div class="project-info">
+          <div class="typ">AC Duct Cutting</div>
+          <h4>HVAC Riser Openings</h4>
+          <div class="loc">Abu Dhabi Tower</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="coverage" id="coverage">
+  <div class="container">
+    <div class="coverage-wrap">
+      <div class="fade-in">
+        <div class="coverage-map">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="dotPattern" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1" fill="#2a2d31"/>
+              </pattern>
+            </defs>
+            <path d="M 40 140 L 90 110 L 140 95 L 195 85 L 240 80 L 280 92 L 320 115 L 355 140 L 360 175 L 345 210 L 330 250 L 300 285 L 270 310 L 230 325 L 180 320 L 140 305 L 100 280 L 70 245 L 50 200 Z"
+                  fill="url(#dotPattern)" stroke="#3a3e44" stroke-width="1.5"/>
+            <path d="M 60 145 L 105 120 L 150 105 L 200 96 L 245 92 L 285 105 L 315 130 L 340 160 L 340 200 L 320 240 L 290 275 L 255 295 L 215 305 L 175 300 L 140 285 L 110 265 L 85 230 L 70 195 Z"
+                  fill="none" stroke="#4a4e54" stroke-width="0.8" stroke-dasharray="3 4"/>
+            <g transform="translate(50, 50)" opacity="0.5">
+              <circle cx="0" cy="0" r="14" fill="none" stroke="#666" stroke-width="0.8"/>
+              <path d="M 0 -10 L 3 0 L 0 10 L -3 0 Z" fill="#e2231a"/>
+              <text x="0" y="-18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#888">N</text>
+            </g>
+            <text x="20" y="395" font-family="JetBrains Mono, monospace" font-size="8" fill="#555">UAE · 24°00'N 54°00'E</text>
+          </svg>
+          <div class="map-pin" style="left: 50%; top: 42%;"></div>
+          <div class="map-pin-label" style="left: 50%; top: 42%;">Dubai</div>
+
+          <div class="map-pin" style="left: 58%; top: 35%;"></div>
+          <div class="map-pin-label" style="left: 58%; top: 35%;">Sharjah</div>
+
+          <div class="map-pin" style="left: 62%; top: 30%;"></div>
+
+          <div class="map-pin" style="left: 35%; top: 52%;"></div>
+          <div class="map-pin-label" style="left: 35%; top: 52%;">Abu Dhabi</div>
+
+          <div class="map-pin" style="left: 75%; top: 25%;"></div>
+        </div>
+      </div>
+
+      <div class="fade-in">
+        <div class="sec-eyebrow">06 / Coverage</div>
+        <h2 class="sec-title">We Cover<br>The Whole <span class="red">Country.</span></h2>
+        <p class="sec-desc" style="margin-top: 22px;">Same crew, same equipment, same standard — whichever Emirate the site is in. No subcontracting, no third-party teams.</p>
+
+        <ul class="coverage-list">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Dubai</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Sharjah</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Abu Dhabi</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Ajman</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Ras Al Khaimah</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Fujairah</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Umm Al Quwain</li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><polyline points="5 12 10 17 19 7"/></svg></span>Al Ain</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="sec-header center fade-in">
+      <div class="sec-eyebrow">07 / Site Feedback</div>
+      <h2 class="sec-title">What Contractors <span class="red">Say.</span></h2>
+    </div>
+
+    <div class="test-grid fade-in">
+      <div class="test-card">
+        <div class="test-quote">"</div>
+        <div class="test-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <p>Called them at 9pm for a shutdown window the next morning. Crew was on site at 5am, cut 18 cores through a 350mm slab and were off by 8. No drama, clean work, fair invoice. Use them on every project now.</p>
+        <div class="test-author">
+          <div class="av">RH</div>
+          <div class="info">
+            <div class="name">Rashid H.</div>
+            <div class="role">Project Manager · MEP Contractor</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-card">
+        <div class="test-quote">"</div>
+        <div class="test-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <p>Needed two doorways cut through old block walls in my villa in Al Barsha. They came when they said they would, cut straight clean openings and took the rubble away the same day. Final price matched the quote — exactly.</p>
+        <div class="test-author">
+          <div class="av">SK</div>
+          <div class="info">
+            <div class="name">Sarah K.</div>
+            <div class="role">Villa Owner · Dubai</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-card">
+        <div class="test-quote">"</div>
+        <div class="test-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <p>Hired three cutting companies on previous jobs. This one is the only one I'd recommend. Proper equipment, no chipped edges, no oversized openings, and they actually clean up after. That last part — surprisingly rare on cutting jobs.</p>
+        <div class="test-author">
+          <div class="av">MA</div>
+          <div class="info">
+            <div class="name">Mohamed A.</div>
+            <div class="role">Site Foreman · Main Contractor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="sec-header center fade-in">
+      <div class="sec-eyebrow">08 / Common Questions</div>
+      <h2 class="sec-title">Straight <span class="red">Answers.</span></h2>
+    </div>
+
+    <div class="faq-wrap fade-in">
+      <div class="faq-item open">
+        <button class="faq-q">
+          How fast can you be on site?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            For urgent jobs in Dubai and Sharjah, usually within 60 minutes. Other Emirates, same day in most cases. Night and weekend jobs are planned the day before — send a WhatsApp with the location and we'll commit to a time and stick to it.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          What does it cost?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Pricing depends on the cut depth, the reinforcement, access and the number of openings. Send a photo or drawing on WhatsApp and we'll quote within the hour. One price, no extras invented mid-job — if site conditions change we tell you before we cut.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Will the cutting damage the rest of the wall or slab?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            No. Diamond cutting is precise — score lines exactly on the dimension, no impact, no over-break, no cracks running into adjacent surfaces. That's the entire reason it's done this way instead of with a breaker.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Can you work in occupied buildings?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Yes. We use electric machines and wet cutting indoors to keep noise and dust controlled. Slurry is contained and vacuumed. We're regularly cutting in offices, retail spaces and operational buildings during night or off-peak windows.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Do you remove the debris?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Standard. Cores, slab cuts and demolished sections are removed unless you specifically want them left on site. The area is left wiped down and ready for the next trade.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          What's the maximum depth you can cut?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Standard floor and wall saws cut up to 400mm. For deeper structural work we use wire sawing which has no real depth limit. Tell us the wall or slab thickness and we'll bring the correct machine — no second visits.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Are you insured?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Yes. Public liability and operator insurance are in place. Documentation can be sent ahead for your project file before we mobilise — common request from main contractors and we have it ready.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">
+          Do you work weekends and nights?
+          <span class="icon"></span>
+        </button>
+        <div class="faq-a">
+          <div class="faq-a-inner">
+            Yes. A large share of our work is shutdown windows, night programmes and weekend slots — when buildings are empty and contractors need to cut without disrupting operations. Plan it with us and the time is yours.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <div class="final-inner">
+      <h2>Need It Cut?<br><span class="red">Call Now.</span></h2>
+      <p>Send a photo, drawing or location on WhatsApp. You'll get a price within the hour and a crew on site when you need them.</p>
+      <div class="final-ctas">
+        <a href="tel:+971545477065" class="btn btn-call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call 054 547 7065
+        </a>
+        <a href="https://wa.me/971545477065" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.5 14.4l-2.6-1.2c-.3-.1-.7 0-.9.3l-.9 1.1c-1.5-.7-2.7-1.9-3.4-3.4l1.1-.9c.3-.2.4-.6.3-.9L9.9 6.8c-.2-.4-.6-.6-1-.5l-2.3.6c-.4.1-.7.5-.7.9 0 5.4 4.4 9.8 9.8 9.8.4 0 .8-.3.9-.7l.6-2.3c.1-.4-.1-.8-.5-1zm.6-12.4H6c-2.2 0-4 1.8-4 4v16l4-4h12c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4z"/>
+          </svg>
+          WhatsApp Now
+        </a>
+      </div>
+      <div class="final-info">
+        <span>24/7 Across UAE</span>
+        <span>Under 60min Response</span>
+        <span>Fixed-Price Quotes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a href="#" class="logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="square">
+              <circle cx="12" cy="12" r="5"/>
+              <circle cx="12" cy="12" r="9"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <div class="ln1">Dubai Concrete<br>Cutting</div>
+            <div class="ln2">UAE · Est. Operations</div>
+          </div>
+        </a>
+        <p>Core, slab, wall and controlled demolition work for contractors, builders and property owners across the United Arab Emirates. Proper equipment. Trained operators. Sites left clean.</p>
+      </div>
+
+      <div class="foot-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Core Cutting</a></li>
+          <li><a href="#services">Slab Cutting</a></li>
+          <li><a href="#services">Wall Cutting</a></li>
+          <li><a href="#services">Door Cutting</a></li>
+          <li><a href="#services">AC Duct Cutting</a></li>
+          <li><a href="#services">Beam Cutting</a></li>
+          <li><a href="#services">Controlled Demolition</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h5>Coverage</h5>
+        <ul>
+          <li><a href="#coverage">Dubai</a></li>
+          <li><a href="#coverage">Sharjah</a></li>
+          <li><a href="#coverage">Abu Dhabi</a></li>
+          <li><a href="#coverage">Ajman</a></li>
+          <li><a href="#coverage">Ras Al Khaimah</a></li>
+          <li><a href="#coverage">Fujairah</a></li>
+          <li><a href="#coverage">Umm Al Quwain</a></li>
+          <li><a href="#coverage">Al Ain</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col foot-contact">
+        <h5>Contact</h5>
+        <div class="item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <div><strong>054 547 7065</strong><br>24/7 Operations Line</div>
+        </div>
+        <div class="item">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.5 14.4l-2.6-1.2c-.3-.1-.7 0-.9.3l-.9 1.1c-1.5-.7-2.7-1.9-3.4-3.4l1.1-.9c.3-.2.4-.6.3-.9L9.9 6.8c-.2-.4-.6-.6-1-.5l-2.3.6c-.4.1-.7.5-.7.9 0 5.4 4.4 9.8 9.8 9.8.4 0 .8-.3.9-.7l.6-2.3c.1-.4-.1-.8-.5-1zm.6-12.4H6c-2.2 0-4 1.8-4 4v16l4-4h12c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4z"/>
+          </svg>
+          <div><strong>WhatsApp</strong><br>054 547 7065</div>
+        </div>
+        <div class="item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          <div><strong>Dubai & Sharjah</strong><br>Serving all UAE Emirates</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <div>© <span id="year"></span> Dubai Concrete Cutting · All rights reserved</div>
+      <div class="mono">UAE · 24/7 OPERATIONS</div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/971545477065" class="float-wa" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.5 14.4l-2.6-1.2c-.3-.1-.7 0-.9.3l-.9 1.1c-1.5-.7-2.7-1.9-3.4-3.4l1.1-.9c.3-.2.4-.6.3-.9L9.9 6.8c-.2-.4-.6-.6-1-.5l-2.3.6c-.4.1-.7.5-.7.9 0 5.4 4.4 9.8 9.8 9.8.4 0 .8-.3.9-.7l.6-2.3c.1-.4-.1-.8-.5-1zm.6-12.4H6c-2.2 0-4 1.8-4 4v16l4-4h12c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4z"/>
+  </svg>
+</a>
+
+<div class="mobile-call-bar">
+  <div class="mobile-call-bar-inner">
+    <a href="tel:+971545477065" class="btn btn-call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      Call Now
+    </a>
+    <a href="https://wa.me/971545477065" class="btn btn-wa">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.5 14.4l-2.6-1.2c-.3-.1-.7 0-.9.3l-.9 1.1c-1.5-.7-2.7-1.9-3.4-3.4l1.1-.9c.3-.2.4-.6.3-.9L9.9 6.8c-.2-.4-.6-.6-1-.5l-2.3.6c-.4.1-.7.5-.7.9 0 5.4 4.4 9.8 9.8 9.8.4 0 .8-.3.9-.7l.6-2.3c.1-.4-.1-.8-.5-1zm.6-12.4H6c-2.2 0-4 1.8-4 4v16l4-4h12c2.2 0 4-1.8 4-4V6c0-2.2-1.8-4-4-4z"/>
+      </svg>
+      WhatsApp
+    </a>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const navHeight = document.querySelector('header.nav').offsetHeight;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 10;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
